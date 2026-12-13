@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T06:38:48Z",
+  "updated": "2026-12-13T08:09:13Z",
   "status": "published",
   "concerts": [
     {
@@ -1818,6 +1818,1712 @@
         "https://sports.khan.co.kr/en/article/202611190721007",
         "https://www.onbackstage.com/music/bts-arirang-world-tour-the-ultimate-setlist-that-could-define-their-historic-comeback",
         "https://global.topstarnews.net/en/articleView.html?idxno=16282806"
+      ]
+    },
+    {
+      "id": "bigbang-los-angeles-2027-03-13",
+      "artist": "BIGBANG",
+      "tour": "BIGBANG 2026-2027 World Tour [XX : COSMOS]",
+      "date": "2027-03-13",
+      "venue": "SoFi Stadium, Inglewood",
+      "city": "Los Angeles",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/d9/3a/c5d93ab5-12ac-3800-c13d-e57b819b6d89/8809519881443_cover.png/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/bigbang/318754656",
+      "news": {
+        "ms": {
+          "title": "BIGBANG di SoFi Stadium pada Mac",
+          "body": "BIGBANG membawa jelajah ulang tahun ke-20 XX : COSMOS ke SoFi Stadium, Inglewood pada 13 Mac 2027 jam 7 malam. Ini satu-satunya tarikh jelajah ini di Amerika Syarikat pada 2027 dalam senarai rasmi YG Entertainment."
+        },
+        "en": {
+          "title": "BIGBANG play SoFi Stadium in March",
+          "body": "BIGBANG bring their 20th anniversary XX : COSMOS tour to SoFi Stadium, Inglewood on 13 March 2027 at 7pm. It is the tour's only US date in 2027 on YG Entertainment's official list."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Fantastic Baby",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Hands Up",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Tonight",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Blue",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "LOSER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "IF YOU",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BAE BAE",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Haru Haru",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Lies",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Universe",
+          "artist": "DAESUNG"
+        },
+        {
+          "title": "LIVE FAST DIE SLOW",
+          "artist": "TAEYANG"
+        },
+        {
+          "title": "POWER",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "Crayon",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "CROOKED",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "BANG BANG BANG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Stupid Liar",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "SOBER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "WE LIKE 2 PARTY",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BiiiG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "HOME SWEET HOME",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "My Heaven",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Sunset Glow",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Last Farewell",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Feeling",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Still Life",
+          "artist": "BIGBANG"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan konsert pembukaan jelajah di Goyang (Ogos 2026); laporan konsert London (September 2026) menyebut lagu utama yang sama. Diringkaskan kepada 25 lagu, jadi beberapa lagu solo ahli tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on the tour's opening shows in Goyang (August 2026); reports from the London show (September 2026) name the same core songs. Trimmed to 25 songs, so some solo stages are left out. May change."
+      },
+      "sources": [
+        "https://www.sofistadium.com/news/detail/k-pop-legends-bigbang-announce-sofi-stadium-show-in-los-angeles-set-to-take-place-march-13-2027",
+        "https://www.livenation.com/event/vvG1IZ_4D3i_nG/bigbang-2027-world-tour",
+        "https://artist.ygfamily.com/ARTISTS/BIGBANG/concert/worldtour/index.html",
+        "https://www.soompi.com/article/1864857wpp/exclusive-bigbang-makes-legendary-return-to-celebrate-20th-anniversary-at-xx-cosmos-world-tour-in-goyang",
+        "https://blog.namanecard.com/en/bigbang-xx-cosmos-london-2026/"
+      ]
+    },
+    {
+      "id": "stray-kids-seattle-2027-05-16",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-05-16",
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di Lumen Field",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Lumen Field, Seattle pada 16 Mei 2027. Ini malam pertama bahagian Amerika Utara jelajah ini."
+        },
+        "en": {
+          "title": "Stray Kids play Lumen Field",
+          "body": "Stray Kids bring the RUN IT world tour to Lumen Field, Seattle on 16 May 2027. This is the first night of the tour's North American leg."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-santa-clara-2027-05-22",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-05-22",
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di Levi's Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Levi's Stadium, Santa Clara pada 22 Mei 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play Levi's Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to Levi's Stadium, Santa Clara on 22 May 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-san-diego-2027-05-25",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-05-25",
+      "venue": "Petco Park",
+      "city": "San Diego",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di Petco Park",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Petco Park, San Diego pada 25 Mei 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play Petco Park",
+          "body": "Stray Kids bring the RUN IT world tour to Petco Park, San Diego on 25 May 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-los-angeles-2027-05-29",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-05-29",
+      "venue": "SoFi Stadium, Inglewood",
+      "city": "Los Angeles",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di SoFi Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di SoFi Stadium, Inglewood, Los Angeles pada 29 Mei 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play SoFi Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to SoFi Stadium, Inglewood, Los Angeles on 29 May 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-arlington-2027-06-03",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-03",
+      "venue": "AT&T Stadium",
+      "city": "Arlington",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di AT&T Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di AT&T Stadium, Arlington pada 3 Jun 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play AT&T Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to AT&T Stadium, Arlington on 3 June 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-houston-2027-06-05",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-05",
+      "venue": "Reliant Stadium",
+      "city": "Houston",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di Reliant Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Reliant Stadium, Houston pada 5 Jun 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play Reliant Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to Reliant Stadium, Houston on 5 June 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-atlanta-2027-06-08",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-08",
+      "venue": "Mercedes-Benz Stadium",
+      "city": "Atlanta",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di Mercedes-Benz Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Mercedes-Benz Stadium, Atlanta pada 8 Jun 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play Mercedes-Benz Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to Mercedes-Benz Stadium, Atlanta on 8 June 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-miami-2027-06-11",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-11",
+      "venue": "Hard Rock Stadium, Miami Gardens",
+      "city": "Miami",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di Hard Rock Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Hard Rock Stadium, Miami Gardens, Miami pada 11 Jun 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play Hard Rock Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to Hard Rock Stadium, Miami Gardens, Miami on 11 June 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-orlando-2027-06-14",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-14",
+      "venue": "Camping World Stadium",
+      "city": "Orlando",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di Camping World Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Camping World Stadium, Orlando pada 14 Jun 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play Camping World Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to Camping World Stadium, Orlando on 14 June 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-chicago-2027-06-18",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-18",
+      "venue": "Soldier Field",
+      "city": "Chicago",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids dua malam di Soldier Field",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di Soldier Field, Chicago pada 18 dan 19 Jun 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play two nights at Soldier Field",
+          "body": "Stray Kids bring the RUN IT world tour to Soldier Field, Chicago on 18 and 19 June 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-baltimore-2027-06-22",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-22",
+      "venue": "M&T Bank Stadium",
+      "city": "Baltimore",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di M&T Bank Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di M&T Bank Stadium, Baltimore pada 22 Jun 2027. Bahagian Amerika Utara jelajah ini merangkumi 14 stadium dari Mei hingga Jun 2027."
+        },
+        "en": {
+          "title": "Stray Kids play M&T Bank Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to M&T Bank Stadium, Baltimore on 22 June 2027. The tour's North American leg covers 14 stadiums from May to June 2027."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
+      ]
+    },
+    {
+      "id": "stray-kids-east-rutherford-2027-06-29",
+      "artist": "Stray Kids",
+      "tour": "Stray Kids World Tour [RUN IT]",
+      "date": "2027-06-29",
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "country": "US",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/05/aa/c005aa79-a3a7-6e28-48e2-4c5e72eff603/8809928957357_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/us/artist/stray-kids/1304823362",
+      "news": {
+        "ms": {
+          "title": "Stray Kids di MetLife Stadium",
+          "body": "Jelajah dunia RUN IT oleh Stray Kids singgah di MetLife Stadium, East Rutherford pada 29 Jun 2027. Ini malam terakhir bahagian Amerika Utara jelajah ini."
+        },
+        "en": {
+          "title": "Stray Kids play MetLife Stadium",
+          "body": "Stray Kids bring the RUN IT world tour to MetLife Stadium, East Rutherford on 29 June 2027. This is the last night of the tour's North American leg."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hall of Fame",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Hellevator",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "District 9",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Side Effects",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Double Knot",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Back Door",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "MANIAC",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CREED",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "SLASH",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "DIVINE",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "In My Head",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "I Do",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLIND SPOT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "BLEEP",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Do It",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "LALALALA",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "CEREMONY",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Chk Chk Boom",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "S-Class",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "RUN IT",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Stray Kids",
+          "artist": "Stray Kids"
+        },
+        {
+          "title": "Phoenix",
+          "artist": "Stray Kids"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang malam pembukaan jelajah ini di Seoul (25 Julai 2026); laporan konsert Hong Kong (5 Disember 2026) menyebut lagu utama yang sama. Medley awal dan lagu encore yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's opening night in Seoul (25 July 2026); a report from the Hong Kong show (5 December 2026) names the same core songs. The early medley and the encore songs that change each night are left out. May change."
+      },
+      "sources": [
+        "https://www.ticketmaster.com/stray-kids-tickets/artist/2593788",
+        "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+        "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+        "https://www.jambase.com/article/stray-kids-run-it-world-tour-seoul-2026-setlist-video",
+        "https://inmusicblog.com/k-pop/stray-kids-run-it-world-tour-setlist/",
+        "https://www.hk01.com/%E7%9C%BE%E6%A8%82%E8%BF%B7/60420973/stray-kids-%E9%9C%87%E6%92%BC%E9%A6%99%E6%B8%AF%E5%95%9F%E5%BE%B7%E4%B8%BB%E5%A0%B4%E9%A4%A8-run-it-%E5%B0%88%E5%A0%B4%E5%9C%93%E6%BB%BF%E8%90%BD%E5%B9%95"
       ]
     }
   ]
