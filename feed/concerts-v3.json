@@ -1,0 +1,1824 @@
+{
+  "version": 1,
+  "updated": "2026-12-13T06:38:48Z",
+  "status": "published",
+  "concerts": [
+    {
+      "id": "bts-bangkok-2026-12-03",
+      "artist": "BTS",
+      "tour": "BTS World Tour 'ARIRANG'",
+      "date": "2026-12-03",
+      "venue": "Rajamangala National Stadium",
+      "city": "Bangkok",
+      "country": "TH",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/0a/7b/690a7bb3-4483-2418-158c-9276d7d98f81/823375049500_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/th/artist/bts/883131348",
+      "news": {
+        "ms": {
+          "title": "BTS tiga malam di Bangkok",
+          "body": "Jelajah ARIRANG oleh BTS singgah di Rajamangala National Stadium, Bangkok pada 3, 5 dan 6 Disember 2026. Penganjurnya ialah Live Nation Tero."
+        },
+        "en": {
+          "title": "BTS play three nights in Bangkok",
+          "body": "BTS bring the ARIRANG tour to Rajamangala National Stadium, Bangkok on 3, 5 and 6 December 2026. The promoter is Live Nation Tero."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hooligan",
+          "artist": "BTS"
+        },
+        {
+          "title": "Aliens",
+          "artist": "BTS"
+        },
+        {
+          "title": "Run BTS",
+          "artist": "BTS"
+        },
+        {
+          "title": "they don’t know ’bout us",
+          "artist": "BTS"
+        },
+        {
+          "title": "Like Animals",
+          "artist": "BTS"
+        },
+        {
+          "title": "FAKE LOVE",
+          "artist": "BTS"
+        },
+        {
+          "title": "SWIM",
+          "artist": "BTS"
+        },
+        {
+          "title": "Merry Go Round",
+          "artist": "BTS"
+        },
+        {
+          "title": "2.0",
+          "artist": "BTS"
+        },
+        {
+          "title": "NORMAL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Not Today",
+          "artist": "BTS"
+        },
+        {
+          "title": "MIC Drop",
+          "artist": "BTS"
+        },
+        {
+          "title": "FYA",
+          "artist": "BTS"
+        },
+        {
+          "title": "Burning Up (FIRE)",
+          "artist": "BTS"
+        },
+        {
+          "title": "Body to Body",
+          "artist": "BTS"
+        },
+        {
+          "title": "IDOL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Come Over",
+          "artist": "BTS"
+        },
+        {
+          "title": "Butter",
+          "artist": "BTS"
+        },
+        {
+          "title": "Dynamite",
+          "artist": "BTS"
+        },
+        {
+          "title": "Please",
+          "artist": "BTS"
+        },
+        {
+          "title": "Into the Sun",
+          "artist": "BTS"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang tiga persembahan pertama jelajah ini di Asia (Kaohsiung, 19 hingga 22 November 2026) yang mengekalkan susunan lagu tetap yang sama. Dua slot lagu kejutan selepas Dynamite bertukar setiap malam dan tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's first Asia shows (Kaohsiung, 19 to 22 November 2026), which kept the same fixed song order. The two surprise slots after Dynamite change every night and are left out. May change."
+      },
+      "sources": [
+        "https://www.nationthailand.com/life/entertainment/40066529",
+        "https://en.thairath.co.th/entertain/music/2934709",
+        "https://www.livenation.com/artist/K8vZ917KpXV/bts-events",
+        "https://sports.khan.co.kr/en/article/202611190721007",
+        "https://www.onbackstage.com/music/bts-arirang-world-tour-the-ultimate-setlist-that-could-define-their-historic-comeback",
+        "https://global.topstarnews.net/en/articleView.html?idxno=16282806"
+      ]
+    },
+    {
+      "id": "5sos-kl-2026-12-04",
+      "artist": "5 Seconds of Summer",
+      "tour": "Everyone's a Star! World Tour",
+      "date": "2026-12-04",
+      "venue": "Unifi Arena, Bukit Jalil",
+      "city": "Kuala Lumpur",
+      "country": "MY",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/15/8e/88158e7f-2fc5-e585-f988-6cebcedd015d/25UM1IM44815.rgb.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/my/artist/5-seconds-of-summer/538811449",
+      "news": {
+        "ms": {
+          "title": "5SOS malam kedua di Unifi Arena",
+          "body": "5 Seconds of Summer membuat persembahan di Unifi Arena, Bukit Jalil pada 4 Disember 2026 jam 8 malam. Tarikh ini ditambah selepas tiket malam pertama pada 17 November habis dijual, dan turut tersenarai di laman rasmi kumpulan itu."
+        },
+        "en": {
+          "title": "5SOS add a second night at Unifi Arena",
+          "body": "5 Seconds of Summer play Unifi Arena, Bukit Jalil on 4 December 2026 at 8pm. The date was added after their 17 November show sold out, and it is listed on the band's official site."
+        }
+      },
+      "setlist": [
+        {
+          "title": "NOT OK",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "No. 1 Obsession",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Teeth",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Easier",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "More",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "istillfeelthesame",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "No Shame",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "She's Kinda Hot",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Boyband",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Telephone Busy",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Evolve",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Bad Omens",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Ghost of You",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "I'm Scared I’ll Never Sleep Again",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Starting Line",
+          "artist": "Luke Hemmings"
+        },
+        {
+          "title": "Have U Found What Ur Looking For?",
+          "artist": "Ashton Irwin"
+        },
+        {
+          "title": "Don't Forget You Love Me",
+          "artist": "Calum Hood"
+        },
+        {
+          "title": "enough",
+          "artist": "Michael Clifford"
+        },
+        {
+          "title": "Amnesia",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "English Love Affair",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Voodoo Doll",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Jet Black Heart",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "She Looks So Perfect",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Everyone’s A Star!",
+          "artist": "5 Seconds of Summer"
+        },
+        {
+          "title": "Youngblood",
+          "artist": "5 Seconds of Summer"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan persembahan jelajah ini di Amerika Utara (Mei 2026) dan New Zealand (Oktober 2026). Termasuk segmen lagu solo ahli kumpulan. Slot lagu yang bertukar setiap malam tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on this tour's shows in North America (May 2026) and New Zealand (October 2026). Includes the members' solo segment. Rotating slots are left out. May change."
+      },
+      "sources": [
+        "https://5sos.com/tour",
+        "https://thesmartlocal.my/5sos-concert-kl/",
+        "https://newswav.com/article/5-seconds-of-summer-adds-second-kl-show-to-everyone-s-a-star-tour-A2606_dvwPpJ",
+        "https://blog.ticketmaster.com/5-seconds-of-summer-setlist/",
+        "https://www.rova.nz/articles/review-5-seconds-of-summer-give-nz-a-night-of-neon-lights-and-nostalgia"
+      ]
+    },
+    {
+      "id": "ella-kl-2026-12-05",
+      "artist": "Ella",
+      "tour": "Majlis Tertinggi Rockqueen Ella: Sidang Penutup",
+      "date": "2026-12-05",
+      "venue": "Unifi Arena, Bukit Jalil",
+      "city": "Kuala Lumpur",
+      "country": "MY",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6f/b9/44/6fb944dc-5278-2af0-3594-8af64ed2c85a/00602557983432.rgb.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/my/artist/ella/951103724",
+      "news": {
+        "ms": {
+          "title": "Ella tutup siri Majlis Tertinggi Rockqueen",
+          "body": "Konsert Sidang Penutup berlangsung di Unifi Arena, Bukit Jalil pada 5 Disember 2026, bersama Yuna dan Datuk Ziana Zain. Tiket dijual di hitmanlive.com sejak 22 Oktober, bermula RM179."
+        },
+        "en": {
+          "title": "Ella closes her Rockqueen concert series",
+          "body": "The Sidang Penutup finale takes place at Unifi Arena, Bukit Jalil on 5 December 2026, with Yuna and Datuk Ziana Zain as guests. Tickets have been on sale at hitmanlive.com since 22 October, from RM179."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Rama Rama",
+          "artist": "Ella"
+        },
+        {
+          "title": "Baldu Biru",
+          "artist": "Ella"
+        },
+        {
+          "title": "Dua Insan Bercinta",
+          "artist": "Ella"
+        },
+        {
+          "title": "Layar Impian",
+          "artist": "Ella"
+        },
+        {
+          "title": "Kesal",
+          "artist": "Ella"
+        },
+        {
+          "title": "Bayangan",
+          "artist": "Ella"
+        },
+        {
+          "title": "Cinta Selembut Sutera",
+          "artist": "Ella"
+        },
+        {
+          "title": "Retak",
+          "artist": "Ella"
+        },
+        {
+          "title": "Tiada Tangis Lagi",
+          "artist": "Ella"
+        },
+        {
+          "title": "Kasih",
+          "artist": "Ella"
+        },
+        {
+          "title": "Pedih",
+          "artist": "Ella"
+        },
+        {
+          "title": "Sembilu",
+          "artist": "Ella"
+        },
+        {
+          "title": "Pengemis Cinta",
+          "artist": "Ella"
+        },
+        {
+          "title": "Sepi Sekuntum Mawar Merah",
+          "artist": "Ella"
+        },
+        {
+          "title": "Peace Love Rindu",
+          "artist": "Ella"
+        },
+        {
+          "title": "Standing In The Eyes Of The World",
+          "artist": "Ella"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan sahaja. Senarai ini ialah lagu yang dilaporkan dalam konsert Ella di Bukit Jalil (Februari 2026), Pulau Pinang (Ogos 2026) dan Axiata Arena (Jun 2023); susunannya bukan susunan sebenar. Penganjur guna konsep Audience Choice yang membolehkan peminat menentukan sebahagian senarai lagu, jadi senarai sebenar mungkin banyak berbeza. Lagu artis jemputan tidak dimasukkan.",
+        "en": "Expected only. These are songs reported at Ella's concerts in Bukit Jalil (February 2026), Penang (August 2026) and Axiata Arena (June 2023); the order is not the real running order. The organiser uses an Audience Choice format that lets fans shape part of the setlist, so the actual list may differ a lot. Guest artists' songs are not included."
+      },
+      "sources": [
+        "https://www.hitmanlive.com/events/majlis-tertinggi-rockqueen-ella-sidang-penutup",
+        "https://www.bernama.com/en/news.php?id=2623665",
+        "https://says.com/my/popular/konsert-majlis-tertinggi-rockqueen-ella-bersama-yuna-datuk-ziana-zain-5-disember-ini",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/02/15/malaysia039s-rock-diva-ella-grooves-with-55000-fans-in-grand-style-in-her-historic-concert-in-bukit-jalil",
+        "https://berita.rtm.gov.my/gemerlap/senarai-berita-gemerlap/senarai-artikel/ella-rai-ulang-tahun-ke-60-dalam-konsert-homecoming-di-p-pinang/",
+        "https://www.nst.com.my/amp/lifestyle/groove/2023/06/918977/showbiz-ella-gives-axiata-arena-3-hours-non-stop-hits-35th"
+      ]
+    },
+    {
+      "id": "bts-kl-2026-12-12",
+      "artist": "BTS",
+      "tour": "BTS World Tour 'ARIRANG'",
+      "date": "2026-12-12",
+      "venue": "TM Stadium Nasional, Bukit Jalil",
+      "city": "Kuala Lumpur",
+      "country": "MY",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/0a/7b/690a7bb3-4483-2418-158c-9276d7d98f81/823375049500_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/my/artist/bts/883131348",
+      "news": {
+        "ms": {
+          "title": "BTS dua malam di Bukit Jalil",
+          "body": "Jelajah dunia ARIRANG oleh BTS singgah di TM Stadium Nasional, Bukit Jalil pada 12 dan 13 Disember 2026 jam 7.30 malam. Live Nation Malaysia menyenaraikan jualan umum tiket sebagai habis dijual."
+        },
+        "en": {
+          "title": "BTS play two nights at Bukit Jalil",
+          "body": "BTS bring the ARIRANG world tour to TM Stadium Nasional, Bukit Jalil on 12 and 13 December 2026 at 7.30pm. Live Nation Malaysia lists the general sale as sold out."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hooligan",
+          "artist": "BTS"
+        },
+        {
+          "title": "Aliens",
+          "artist": "BTS"
+        },
+        {
+          "title": "Run BTS",
+          "artist": "BTS"
+        },
+        {
+          "title": "they don’t know ’bout us",
+          "artist": "BTS"
+        },
+        {
+          "title": "Like Animals",
+          "artist": "BTS"
+        },
+        {
+          "title": "FAKE LOVE",
+          "artist": "BTS"
+        },
+        {
+          "title": "SWIM",
+          "artist": "BTS"
+        },
+        {
+          "title": "Merry Go Round",
+          "artist": "BTS"
+        },
+        {
+          "title": "2.0",
+          "artist": "BTS"
+        },
+        {
+          "title": "NORMAL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Not Today",
+          "artist": "BTS"
+        },
+        {
+          "title": "MIC Drop",
+          "artist": "BTS"
+        },
+        {
+          "title": "FYA",
+          "artist": "BTS"
+        },
+        {
+          "title": "Burning Up (FIRE)",
+          "artist": "BTS"
+        },
+        {
+          "title": "Body to Body",
+          "artist": "BTS"
+        },
+        {
+          "title": "IDOL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Come Over",
+          "artist": "BTS"
+        },
+        {
+          "title": "Butter",
+          "artist": "BTS"
+        },
+        {
+          "title": "Dynamite",
+          "artist": "BTS"
+        },
+        {
+          "title": "Please",
+          "artist": "BTS"
+        },
+        {
+          "title": "Into the Sun",
+          "artist": "BTS"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang tiga persembahan pertama jelajah ini di Asia (Kaohsiung, 19 hingga 22 November 2026) yang mengekalkan susunan lagu tetap yang sama. Dua slot lagu kejutan selepas Dynamite bertukar setiap malam dan tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's first Asia shows (Kaohsiung, 19 to 22 November 2026), which kept the same fixed song order. The two surprise slots after Dynamite change every night and are left out. May change."
+      },
+      "sources": [
+        "https://www.livenation.my/bts-world-tour-arirang-in-kuala-lumpur-kuala-lumpur-edp1675786",
+        "https://www.thestar.com.my/lifestyle/entertainment/2026/01/14/bts-to-hold-concert-in-kl-on-dec-12--13",
+        "https://www.livenation.com/artist/K8vZ917KpXV/bts-events",
+        "https://sports.khan.co.kr/en/article/202611190721007",
+        "https://www.onbackstage.com/music/bts-arirang-world-tour-the-ultimate-setlist-that-could-define-their-historic-comeback",
+        "https://global.topstarnews.net/en/articleView.html?idxno=16282806"
+      ]
+    },
+    {
+      "id": "bigbang-tokyo-2026-12-13",
+      "artist": "BIGBANG",
+      "tour": "BIGBANG 2026-2027 World Tour [XX : COSMOS]",
+      "date": "2026-12-13",
+      "venue": "Tokyo Dome",
+      "city": "Tokyo",
+      "country": "JP",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/d9/3a/c5d93ab5-12ac-3800-c13d-e57b819b6d89/8809519881443_cover.png/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/jp/artist/bigbang/318754656",
+      "news": {
+        "ms": {
+          "title": "BIGBANG tiga malam di Tokyo Dome",
+          "body": "BIGBANG membuat persembahan di Tokyo Dome pada 13, 14 dan 15 Disember 2026. Tokyo ialah sebahagian daripada jelajah empat dome mereka di Jepun."
+        },
+        "en": {
+          "title": "BIGBANG play three nights at Tokyo Dome",
+          "body": "BIGBANG play Tokyo Dome on 13, 14 and 15 December 2026. Tokyo is part of their four-dome tour of Japan."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Fantastic Baby",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Hands Up",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Tonight",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Blue",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "LOSER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "IF YOU",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BAE BAE",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Haru Haru",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Lies",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Universe",
+          "artist": "DAESUNG"
+        },
+        {
+          "title": "LIVE FAST DIE SLOW",
+          "artist": "TAEYANG"
+        },
+        {
+          "title": "POWER",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "Crayon",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "CROOKED",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "BANG BANG BANG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Stupid Liar",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "SOBER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "WE LIKE 2 PARTY",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BiiiG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "HOME SWEET HOME",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "My Heaven",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Sunset Glow",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Last Farewell",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Feeling",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Still Life",
+          "artist": "BIGBANG"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan konsert pembukaan jelajah di Goyang (Ogos 2026); laporan konsert London (September 2026) menyebut lagu utama yang sama. Diringkaskan kepada 25 lagu, jadi beberapa lagu solo ahli tidak dimasukkan. Mungkin berubah. Persembahan di Jepun mungkin guna versi atau lagu bahasa Jepun.",
+        "en": "Expected, based on the tour's opening shows in Goyang (August 2026); reports from the London show (September 2026) name the same core songs. Trimmed to 25 songs, so some solo stages are left out. May change. Shows in Japan may use Japanese versions or Japanese songs."
+      },
+      "sources": [
+        "https://ygex.jp/bigbang/20th-anniv/",
+        "https://lp.p.pia.jp/article/news/486625/index.html",
+        "https://www.soompi.com/article/1864857wpp/exclusive-bigbang-makes-legendary-return-to-celebrate-20th-anniversary-at-xx-cosmos-world-tour-in-goyang",
+        "https://blog.namanecard.com/en/bigbang-xx-cosmos-london-2026/"
+      ]
+    },
+    {
+      "id": "bts-singapore-2026-12-17",
+      "artist": "BTS",
+      "tour": "BTS World Tour 'ARIRANG'",
+      "date": "2026-12-17",
+      "venue": "National Stadium",
+      "city": "Singapore",
+      "country": "SG",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/0a/7b/690a7bb3-4483-2418-158c-9276d7d98f81/823375049500_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/sg/artist/bts/883131348",
+      "news": {
+        "ms": {
+          "title": "BTS empat malam di Singapura",
+          "body": "BTS membuat persembahan di National Stadium, Singapura pada 17, 19, 20 dan 22 Disember 2026 jam 7 malam. Live Nation Singapura menyenaraikan jualan umum tiket sebagai habis dijual."
+        },
+        "en": {
+          "title": "BTS play four nights in Singapore",
+          "body": "BTS play the National Stadium, Singapore on 17, 19, 20 and 22 December 2026 at 7pm. Live Nation Singapore lists the general sale as sold out."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hooligan",
+          "artist": "BTS"
+        },
+        {
+          "title": "Aliens",
+          "artist": "BTS"
+        },
+        {
+          "title": "Run BTS",
+          "artist": "BTS"
+        },
+        {
+          "title": "they don’t know ’bout us",
+          "artist": "BTS"
+        },
+        {
+          "title": "Like Animals",
+          "artist": "BTS"
+        },
+        {
+          "title": "FAKE LOVE",
+          "artist": "BTS"
+        },
+        {
+          "title": "SWIM",
+          "artist": "BTS"
+        },
+        {
+          "title": "Merry Go Round",
+          "artist": "BTS"
+        },
+        {
+          "title": "2.0",
+          "artist": "BTS"
+        },
+        {
+          "title": "NORMAL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Not Today",
+          "artist": "BTS"
+        },
+        {
+          "title": "MIC Drop",
+          "artist": "BTS"
+        },
+        {
+          "title": "FYA",
+          "artist": "BTS"
+        },
+        {
+          "title": "Burning Up (FIRE)",
+          "artist": "BTS"
+        },
+        {
+          "title": "Body to Body",
+          "artist": "BTS"
+        },
+        {
+          "title": "IDOL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Come Over",
+          "artist": "BTS"
+        },
+        {
+          "title": "Butter",
+          "artist": "BTS"
+        },
+        {
+          "title": "Dynamite",
+          "artist": "BTS"
+        },
+        {
+          "title": "Please",
+          "artist": "BTS"
+        },
+        {
+          "title": "Into the Sun",
+          "artist": "BTS"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang tiga persembahan pertama jelajah ini di Asia (Kaohsiung, 19 hingga 22 November 2026) yang mengekalkan susunan lagu tetap yang sama. Dua slot lagu kejutan selepas Dynamite bertukar setiap malam dan tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's first Asia shows (Kaohsiung, 19 to 22 November 2026), which kept the same fixed song order. The two surprise slots after Dynamite change every night and are left out. May change."
+      },
+      "sources": [
+        "https://www.livenation.sg/bts-world-tour-arirang-in-singapore-singapore-edp1675139",
+        "https://www.stb.gov.sg/about-stb/media-publications/media-centre/singapore-to-host-4-night-bts-performance-in-december-2026--the-longest-run-in-asia--outside-of-korea-and-japan/",
+        "https://www.livenation.com/artist/K8vZ917KpXV/bts-events",
+        "https://sports.khan.co.kr/en/article/202611190721007",
+        "https://www.onbackstage.com/music/bts-arirang-world-tour-the-ultimate-setlist-that-could-define-their-historic-comeback",
+        "https://global.topstarnews.net/en/articleView.html?idxno=16282806"
+      ]
+    },
+    {
+      "id": "bts-jakarta-2026-12-26",
+      "artist": "BTS",
+      "tour": "BTS World Tour 'ARIRANG'",
+      "date": "2026-12-26",
+      "venue": "Gelora Bung Karno Main Stadium",
+      "city": "Jakarta",
+      "country": "ID",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/0a/7b/690a7bb3-4483-2418-158c-9276d7d98f81/823375049500_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/id/artist/bts/883131348",
+      "news": {
+        "ms": {
+          "title": "BTS tiga malam di GBK",
+          "body": "BTS membuat persembahan di Stadion Utama Gelora Bung Karno, Jakarta pada 26, 27 dan 29 Disember 2026. Malam ketiga ditambah selepas tiket dua malam pertama habis dijual, dan persembahan 29 Disember akan disiarkan secara langsung di pawagam."
+        },
+        "en": {
+          "title": "BTS play three nights at GBK",
+          "body": "BTS play Gelora Bung Karno Main Stadium, Jakarta on 26, 27 and 29 December 2026. The third night was added after the first two sold out, and the 29 December show will be broadcast live in cinemas."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hooligan",
+          "artist": "BTS"
+        },
+        {
+          "title": "Aliens",
+          "artist": "BTS"
+        },
+        {
+          "title": "Run BTS",
+          "artist": "BTS"
+        },
+        {
+          "title": "they don’t know ’bout us",
+          "artist": "BTS"
+        },
+        {
+          "title": "Like Animals",
+          "artist": "BTS"
+        },
+        {
+          "title": "FAKE LOVE",
+          "artist": "BTS"
+        },
+        {
+          "title": "SWIM",
+          "artist": "BTS"
+        },
+        {
+          "title": "Merry Go Round",
+          "artist": "BTS"
+        },
+        {
+          "title": "2.0",
+          "artist": "BTS"
+        },
+        {
+          "title": "NORMAL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Not Today",
+          "artist": "BTS"
+        },
+        {
+          "title": "MIC Drop",
+          "artist": "BTS"
+        },
+        {
+          "title": "FYA",
+          "artist": "BTS"
+        },
+        {
+          "title": "Burning Up (FIRE)",
+          "artist": "BTS"
+        },
+        {
+          "title": "Body to Body",
+          "artist": "BTS"
+        },
+        {
+          "title": "IDOL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Come Over",
+          "artist": "BTS"
+        },
+        {
+          "title": "Butter",
+          "artist": "BTS"
+        },
+        {
+          "title": "Dynamite",
+          "artist": "BTS"
+        },
+        {
+          "title": "Please",
+          "artist": "BTS"
+        },
+        {
+          "title": "Into the Sun",
+          "artist": "BTS"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang tiga persembahan pertama jelajah ini di Asia (Kaohsiung, 19 hingga 22 November 2026) yang mengekalkan susunan lagu tetap yang sama. Dua slot lagu kejutan selepas Dynamite bertukar setiap malam dan tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's first Asia shows (Kaohsiung, 19 to 22 November 2026), which kept the same fixed song order. The two surprise slots after Dynamite change every night and are left out. May change."
+      },
+      "sources": [
+        "https://www.cnnindonesia.com/hiburan/20260617123007-227-1369963/konser-arirang-bts-di-gbk-bertambah-jadi-3-hari",
+        "https://indonesia.travel/in-en/events/event-detail/bts-world-tour-2026/",
+        "https://sports.khan.co.kr/en/article/202611190721007",
+        "https://www.onbackstage.com/music/bts-arirang-world-tour-the-ultimate-setlist-that-could-define-their-historic-comeback",
+        "https://global.topstarnews.net/en/articleView.html?idxno=16282806"
+      ]
+    },
+    {
+      "id": "bigbang-kl-2027-01-09",
+      "artist": "BIGBANG",
+      "tour": "BIGBANG 2026-2027 World Tour [XX : COSMOS]",
+      "date": "2027-01-09",
+      "venue": "TM Stadium Nasional, Bukit Jalil",
+      "city": "Kuala Lumpur",
+      "country": "MY",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/d9/3a/c5d93ab5-12ac-3800-c13d-e57b819b6d89/8809519881443_cover.png/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/my/artist/bigbang/318754656",
+      "news": {
+        "ms": {
+          "title": "BIGBANG rai 20 tahun di KL",
+          "body": "BIGBANG membuat persembahan di TM Stadium Nasional, Bukit Jalil pada 9 dan 10 Januari 2027 sempena jelajah dunia ulang tahun ke-20. Malam kedua ditambah selepas tiket malam pertama habis dalam kira-kira 25 minit."
+        },
+        "en": {
+          "title": "BIGBANG mark 20 years in KL",
+          "body": "BIGBANG play TM Stadium Nasional, Bukit Jalil on 9 and 10 January 2027 on their 20th anniversary world tour. The second night was added after the first sold out in about 25 minutes."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Fantastic Baby",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Hands Up",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Tonight",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Blue",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "LOSER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "IF YOU",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BAE BAE",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Haru Haru",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Lies",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Universe",
+          "artist": "DAESUNG"
+        },
+        {
+          "title": "LIVE FAST DIE SLOW",
+          "artist": "TAEYANG"
+        },
+        {
+          "title": "POWER",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "Crayon",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "CROOKED",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "BANG BANG BANG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Stupid Liar",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "SOBER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "WE LIKE 2 PARTY",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BiiiG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "HOME SWEET HOME",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "My Heaven",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Sunset Glow",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Last Farewell",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Feeling",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Still Life",
+          "artist": "BIGBANG"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan konsert pembukaan jelajah di Goyang (Ogos 2026); laporan konsert London (September 2026) menyebut lagu utama yang sama. Diringkaskan kepada 25 lagu, jadi beberapa lagu solo ahli tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on the tour's opening shows in Goyang (August 2026); reports from the London show (September 2026) name the same core songs. Trimmed to 25 songs, so some solo stages are left out. May change."
+      },
+      "sources": [
+        "https://www.malaymail.com/news/showbiz/2026/09/22/bigbangs-kl-concert-sells-out-in-25-minutes-as-kpop-kings-mark-20th-anniversary/236107",
+        "https://says.com/my/entertainment/bigbang-announces-2nd-night-in-kl-after-first-show-sells-out",
+        "https://www.bandwagon.asia/articles/bigbang-announce-2026-2027-xx-cosmos-world-tour-with-stops-in-sngapore-bangkok-manila-jakarta-more",
+        "https://www.soompi.com/article/1864857wpp/exclusive-bigbang-makes-legendary-return-to-celebrate-20th-anniversary-at-xx-cosmos-world-tour-in-goyang",
+        "https://blog.namanecard.com/en/bigbang-xx-cosmos-london-2026/"
+      ]
+    },
+    {
+      "id": "westlife-kl-2027-01-13",
+      "artist": "Westlife",
+      "tour": "Westlife 25: The Anniversary World Tour",
+      "date": "2027-01-13",
+      "venue": "Unifi Arena, Bukit Jalil",
+      "city": "Kuala Lumpur",
+      "country": "MY",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/d1/73/79d1735e-2c49-8143-f5bf-ea7f4a0dfa0f/196873794518.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/my/artist/westlife/807028",
+      "news": {
+        "ms": {
+          "title": "Westlife dua malam di Unifi Arena",
+          "body": "Westlife membawa jelajah ulang tahun ke-25 ke Unifi Arena, Bukit Jalil pada 13 dan 14 Januari 2027. Malam 13 Januari ditambah kerana permintaan tinggi."
+        },
+        "en": {
+          "title": "Westlife play two nights at Unifi Arena",
+          "body": "Westlife bring their 25th anniversary tour to Unifi Arena, Bukit Jalil on 13 and 14 January 2027. The 13 January show was added due to high demand."
+        }
+      },
+      "setlist": [
+        {
+          "title": "World of Our Own",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Uptown Girl",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Bop Bop Baby",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What About Now",
+          "artist": "Westlife"
+        },
+        {
+          "title": "When You're Looking Like That",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What Makes a Man",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Have a Dream",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Lay My Love On You",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Starlight",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Queen of My Heart",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Chariot",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Fool Again",
+          "artist": "Westlife"
+        },
+        {
+          "title": "If I Let You Go",
+          "artist": "Westlife"
+        },
+        {
+          "title": "My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Unbreakable",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Mandy",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Flying Without Wings",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Hello My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "You Raise Me Up",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Swear It Again",
+          "artist": "Westlife"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan setlist jelajah ini di UK yang dilaporkan pada November 2026. Mungkin berubah.",
+        "en": "Expected, based on this tour's UK setlist as reported in November 2026. May change."
+      },
+      "sources": [
+        "https://www.livenation.my/event/westlife-25-the-anniversary-world-tour-kuala-lumpur-tickets-edp1686551",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/05/global-pop-superstar-group-westlife-to-have-two-shows-in-kl-releases-their-25th-album",
+        "https://www.westlife.com/live/",
+        "https://www.hellorayo.co.uk/news/music/pop/westlife-2026-tour-setlist"
+      ]
+    },
+    {
+      "id": "bigbang-jakarta-2027-01-16",
+      "artist": "BIGBANG",
+      "tour": "BIGBANG 2026-2027 World Tour [XX : COSMOS]",
+      "date": "2027-01-16",
+      "venue": "Jakarta International Stadium",
+      "city": "Jakarta",
+      "country": "ID",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/d9/3a/c5d93ab5-12ac-3800-c13d-e57b819b6d89/8809519881443_cover.png/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/id/artist/bigbang/318754656",
+      "news": {
+        "ms": {
+          "title": "BIGBANG dua malam di JIS",
+          "body": "BIGBANG membuat persembahan di Jakarta International Stadium pada 16 dan 17 Januari 2027 sempena jelajah ulang tahun ke-20. Malam 17 Januari ditambah selepas tiket malam pertama habis dalam kira-kira 90 minit."
+        },
+        "en": {
+          "title": "BIGBANG play two nights at JIS",
+          "body": "BIGBANG play Jakarta International Stadium on 16 and 17 January 2027 on their 20th anniversary tour. The 17 January show was added after the first night sold out in about 90 minutes."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Fantastic Baby",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Hands Up",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Tonight",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Blue",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "LOSER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "IF YOU",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BAE BAE",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Haru Haru",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Lies",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Universe",
+          "artist": "DAESUNG"
+        },
+        {
+          "title": "LIVE FAST DIE SLOW",
+          "artist": "TAEYANG"
+        },
+        {
+          "title": "POWER",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "Crayon",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "CROOKED",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "BANG BANG BANG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Stupid Liar",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "SOBER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "WE LIKE 2 PARTY",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BiiiG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "HOME SWEET HOME",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "My Heaven",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Sunset Glow",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Last Farewell",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Feeling",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Still Life",
+          "artist": "BIGBANG"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan konsert pembukaan jelajah di Goyang (Ogos 2026); laporan konsert London (September 2026) menyebut lagu utama yang sama. Diringkaskan kepada 25 lagu, jadi beberapa lagu solo ahli tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on the tour's opening shows in Goyang (August 2026); reports from the London show (September 2026) name the same core songs. Trimmed to 25 songs, so some solo stages are left out. May change."
+      },
+      "sources": [
+        "https://indonesia.travel/in-en/events/event-detail/bigbang-jakarta/",
+        "https://www.medcom.id/hiburan/indis/ybDy83jk-jadwal-dan-cara-beli-tiket-konser-bigbang-jakarta-2027",
+        "https://katadata.co.id/amp/lifestyle/varia/6ab1da75002f5/link-dan-cara-beli-tiket-konser-bigbang-jakarta-17-januari-2027",
+        "https://www.kapanlagi.com/korea/bigbang-tambah-hari-konser-di-jakarta-ini-jadwal-war-tiketnya-74e89a225b.html",
+        "https://www.soompi.com/article/1864857wpp/exclusive-bigbang-makes-legendary-return-to-celebrate-20th-anniversary-at-xx-cosmos-world-tour-in-goyang",
+        "https://blog.namanecard.com/en/bigbang-xx-cosmos-london-2026/"
+      ]
+    },
+    {
+      "id": "westlife-singapore-2027-01-16",
+      "artist": "Westlife",
+      "tour": "Westlife 25: The Anniversary World Tour",
+      "date": "2027-01-16",
+      "venue": "Singapore Indoor Stadium",
+      "city": "Singapore",
+      "country": "SG",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/d1/73/79d1735e-2c49-8143-f5bf-ea7f4a0dfa0f/196873794518.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/sg/artist/westlife/807028",
+      "news": {
+        "ms": {
+          "title": "Westlife di Singapore Indoor Stadium",
+          "body": "Westlife membawa jelajah ulang tahun ke-25 ke Singapore Indoor Stadium pada 16 Januari 2027. Tiket dijual melalui Ticketmaster Singapura."
+        },
+        "en": {
+          "title": "Westlife at Singapore Indoor Stadium",
+          "body": "Westlife bring their 25th anniversary tour to Singapore Indoor Stadium on 16 January 2027. Tickets are sold through Ticketmaster Singapore."
+        }
+      },
+      "setlist": [
+        {
+          "title": "World of Our Own",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Uptown Girl",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Bop Bop Baby",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What About Now",
+          "artist": "Westlife"
+        },
+        {
+          "title": "When You're Looking Like That",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What Makes a Man",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Have a Dream",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Lay My Love On You",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Starlight",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Queen of My Heart",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Chariot",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Fool Again",
+          "artist": "Westlife"
+        },
+        {
+          "title": "If I Let You Go",
+          "artist": "Westlife"
+        },
+        {
+          "title": "My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Unbreakable",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Mandy",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Flying Without Wings",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Hello My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "You Raise Me Up",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Swear It Again",
+          "artist": "Westlife"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan setlist jelajah ini di UK yang dilaporkan pada November 2026. Mungkin berubah.",
+        "en": "Expected, based on this tour's UK setlist as reported in November 2026. May change."
+      },
+      "sources": [
+        "https://www.westlife.com/live/",
+        "https://www.bandwagon.asia/articles/asia-leg-of-westlife-25-the-anniversary-world-tour-to-hit-singapore-philippines-indonesia-more",
+        "https://www.misslobang.com/article/westlife-singapore-2027-third-show-18-january-tickets",
+        "https://secretsingapore.co/westlife-concert-singapore-january-2027/",
+        "https://www.hellorayo.co.uk/news/music/pop/westlife-2026-tour-setlist"
+      ]
+    },
+    {
+      "id": "westlife-jakarta-2027-01-23",
+      "artist": "Westlife",
+      "tour": "Westlife 25: The Anniversary World Tour",
+      "date": "2027-01-23",
+      "venue": "Gelora Bung Karno Main Stadium",
+      "city": "Jakarta",
+      "country": "ID",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/d1/73/79d1735e-2c49-8143-f5bf-ea7f4a0dfa0f/196873794518.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/id/artist/westlife/807028",
+      "news": {
+        "ms": {
+          "title": "Westlife di Stadion GBK, tiket habis",
+          "body": "Westlife membuat persembahan di Stadion Utama Gelora Bung Karno, Jakarta pada 23 Januari 2027. Penganjur Folagopro dan Sound Rhythm mengumumkan tiket habis dijual pada hari pertama jualan umum."
+        },
+        "en": {
+          "title": "Westlife at GBK Stadium, sold out",
+          "body": "Westlife play Gelora Bung Karno Main Stadium, Jakarta on 23 January 2027. Promoters Folagopro and Sound Rhythm announced a sellout on the first day of general sale."
+        }
+      },
+      "setlist": [
+        {
+          "title": "World of Our Own",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Uptown Girl",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Bop Bop Baby",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What About Now",
+          "artist": "Westlife"
+        },
+        {
+          "title": "When You're Looking Like That",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What Makes a Man",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Have a Dream",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Lay My Love On You",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Starlight",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Queen of My Heart",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Chariot",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Fool Again",
+          "artist": "Westlife"
+        },
+        {
+          "title": "If I Let You Go",
+          "artist": "Westlife"
+        },
+        {
+          "title": "My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Unbreakable",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Mandy",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Flying Without Wings",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Hello My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "You Raise Me Up",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Swear It Again",
+          "artist": "Westlife"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan setlist jelajah ini di UK yang dilaporkan pada November 2026. Mungkin berubah.",
+        "en": "Expected, based on this tour's UK setlist as reported in November 2026. May change."
+      },
+      "sources": [
+        "https://www.westlife.com/live/",
+        "https://jogja.antaranews.com/berita/827091/westlife-konser-di-jakarta-januari-2027-tiket-mulai-rp850-ribu",
+        "https://www.cnnindonesia.com/hiburan/20260523215617-227-1361710/konser-25-tahun-westlife-di-gbk-sold-out",
+        "https://www.hellorayo.co.uk/news/music/pop/westlife-2026-tour-setlist"
+      ]
+    },
+    {
+      "id": "westlife-bangkok-2027-01-25",
+      "artist": "Westlife",
+      "tour": "Westlife 25: The Anniversary World Tour",
+      "date": "2027-01-25",
+      "venue": "IMPACT Arena, Muang Thong Thani",
+      "city": "Bangkok",
+      "country": "TH",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/d1/73/79d1735e-2c49-8143-f5bf-ea7f4a0dfa0f/196873794518.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/th/artist/westlife/807028",
+      "news": {
+        "ms": {
+          "title": "Westlife satu malam di Bangkok",
+          "body": "Westlife membuat persembahan di IMPACT Arena, Muang Thong Thani di pinggir Bangkok pada 25 Januari 2027. Penganjurnya ialah Live Nation Tero."
+        },
+        "en": {
+          "title": "Westlife play one night in Bangkok",
+          "body": "Westlife play IMPACT Arena, Muang Thong Thani on the edge of Bangkok on 25 January 2027. The promoter is Live Nation Tero."
+        }
+      },
+      "setlist": [
+        {
+          "title": "World of Our Own",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Uptown Girl",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Bop Bop Baby",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What About Now",
+          "artist": "Westlife"
+        },
+        {
+          "title": "When You're Looking Like That",
+          "artist": "Westlife"
+        },
+        {
+          "title": "What Makes a Man",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Have a Dream",
+          "artist": "Westlife"
+        },
+        {
+          "title": "I Lay My Love On You",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Starlight",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Queen of My Heart",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Chariot",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Fool Again",
+          "artist": "Westlife"
+        },
+        {
+          "title": "If I Let You Go",
+          "artist": "Westlife"
+        },
+        {
+          "title": "My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Unbreakable",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Mandy",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Flying Without Wings",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Hello My Love",
+          "artist": "Westlife"
+        },
+        {
+          "title": "You Raise Me Up",
+          "artist": "Westlife"
+        },
+        {
+          "title": "Swear It Again",
+          "artist": "Westlife"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan setlist jelajah ini di UK yang dilaporkan pada November 2026. Mungkin berubah.",
+        "en": "Expected, based on this tour's UK setlist as reported in November 2026. May change."
+      },
+      "sources": [
+        "https://www.livenationtero.co.th/event/westlife-25-the-anniversary-world-tour-bangkok-tickets-edp1686411",
+        "https://www.westlife.com/live/",
+        "https://www.bkmagazine.com/city-living/westlife-comes-to-bangkok-in-january-2027-for-their-25th-anniversary-tour/",
+        "https://www.hellorayo.co.uk/news/music/pop/westlife-2026-tour-setlist"
+      ]
+    },
+    {
+      "id": "bigbang-manila-2027-02-20",
+      "artist": "BIGBANG",
+      "tour": "BIGBANG 2026-2027 World Tour [XX : COSMOS]",
+      "date": "2027-02-20",
+      "venue": "SMDC Festival Grounds",
+      "city": "Manila",
+      "country": "PH",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/d9/3a/c5d93ab5-12ac-3800-c13d-e57b819b6d89/8809519881443_cover.png/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/ph/artist/bigbang/318754656",
+      "news": {
+        "ms": {
+          "title": "BIGBANG ke Manila pada Februari",
+          "body": "BIGBANG membuat persembahan di SMDC Festival Grounds, Parañaque pada 20 Februari 2027 sempena jelajah ulang tahun ke-20. Ini kali pertama kumpulan K-pop membuat persembahan di venue itu."
+        },
+        "en": {
+          "title": "BIGBANG head to Manila in February",
+          "body": "BIGBANG play SMDC Festival Grounds, Parañaque on 20 February 2027 on their 20th anniversary tour. BIGBANG are the first K-pop group to play the venue."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Fantastic Baby",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Hands Up",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Tonight",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Blue",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "LOSER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "IF YOU",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BAE BAE",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Haru Haru",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Lies",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Universe",
+          "artist": "DAESUNG"
+        },
+        {
+          "title": "LIVE FAST DIE SLOW",
+          "artist": "TAEYANG"
+        },
+        {
+          "title": "POWER",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "Crayon",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "CROOKED",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "BANG BANG BANG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Stupid Liar",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "SOBER",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "WE LIKE 2 PARTY",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "BiiiG",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "HOME SWEET HOME",
+          "artist": "G-DRAGON"
+        },
+        {
+          "title": "My Heaven",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Sunset Glow",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Last Farewell",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Feeling",
+          "artist": "BIGBANG"
+        },
+        {
+          "title": "Still Life",
+          "artist": "BIGBANG"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan konsert pembukaan jelajah di Goyang (Ogos 2026); laporan konsert London (September 2026) menyebut lagu utama yang sama. Diringkaskan kepada 25 lagu, jadi beberapa lagu solo ahli tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on the tour's opening shows in Goyang (August 2026); reports from the London show (September 2026) name the same core songs. Trimmed to 25 songs, so some solo stages are left out. May change."
+      },
+      "sources": [
+        "https://philstarlife.com/celebrity/240246-bigbang-ph-concert-2027",
+        "https://tribune.net.ph/2026/08/30/bigbangs-2027-manila-concert-heres-what-we-know-so-far",
+        "https://www.philstar.com/business/2026/07/15/2542339/bigbang-adds-manila-comeback-20th-anniversary-tour",
+        "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/994902/bigbang-is-coming-to-manila-in-2027/story/",
+        "https://www.soompi.com/article/1864857wpp/exclusive-bigbang-makes-legendary-return-to-celebrate-20th-anniversary-at-xx-cosmos-world-tour-in-goyang",
+        "https://blog.namanecard.com/en/bigbang-xx-cosmos-london-2026/"
+      ]
+    },
+    {
+      "id": "bts-bulacan-2027-03-13",
+      "artist": "BTS",
+      "tour": "BTS World Tour 'ARIRANG'",
+      "date": "2027-03-13",
+      "venue": "Philippine Sports Stadium",
+      "city": "Bulacan",
+      "country": "PH",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/0a/7b/690a7bb3-4483-2418-158c-9276d7d98f81/823375049500_Cover.jpg/600x600bb.jpg",
+      "appleMusicURL": "https://music.apple.com/ph/artist/bts/883131348",
+      "news": {
+        "ms": {
+          "title": "BTS tiga malam di Bulacan",
+          "body": "BTS menutup jelajah ARIRANG di Philippine Sports Stadium, Bulacan, utara Manila, pada 13, 14 dan 16 Mac 2027. Malam 16 Mac diumumkan sebagai tarikh tambahan pada Jun 2026."
+        },
+        "en": {
+          "title": "BTS play three nights in Bulacan",
+          "body": "BTS close the ARIRANG tour at Philippine Sports Stadium, Bulacan, north of Manila, on 13, 14 and 16 March 2027. The 16 March show was announced as an added date in June 2026."
+        }
+      },
+      "setlist": [
+        {
+          "title": "Hooligan",
+          "artist": "BTS"
+        },
+        {
+          "title": "Aliens",
+          "artist": "BTS"
+        },
+        {
+          "title": "Run BTS",
+          "artist": "BTS"
+        },
+        {
+          "title": "they don’t know ’bout us",
+          "artist": "BTS"
+        },
+        {
+          "title": "Like Animals",
+          "artist": "BTS"
+        },
+        {
+          "title": "FAKE LOVE",
+          "artist": "BTS"
+        },
+        {
+          "title": "SWIM",
+          "artist": "BTS"
+        },
+        {
+          "title": "Merry Go Round",
+          "artist": "BTS"
+        },
+        {
+          "title": "2.0",
+          "artist": "BTS"
+        },
+        {
+          "title": "NORMAL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Not Today",
+          "artist": "BTS"
+        },
+        {
+          "title": "MIC Drop",
+          "artist": "BTS"
+        },
+        {
+          "title": "FYA",
+          "artist": "BTS"
+        },
+        {
+          "title": "Burning Up (FIRE)",
+          "artist": "BTS"
+        },
+        {
+          "title": "Body to Body",
+          "artist": "BTS"
+        },
+        {
+          "title": "IDOL",
+          "artist": "BTS"
+        },
+        {
+          "title": "Come Over",
+          "artist": "BTS"
+        },
+        {
+          "title": "Butter",
+          "artist": "BTS"
+        },
+        {
+          "title": "Dynamite",
+          "artist": "BTS"
+        },
+        {
+          "title": "Please",
+          "artist": "BTS"
+        },
+        {
+          "title": "Into the Sun",
+          "artist": "BTS"
+        }
+      ],
+      "setlistNote": {
+        "ms": "Jangkaan, berdasarkan laporan media tentang tiga persembahan pertama jelajah ini di Asia (Kaohsiung, 19 hingga 22 November 2026) yang mengekalkan susunan lagu tetap yang sama. Dua slot lagu kejutan selepas Dynamite bertukar setiap malam dan tidak dimasukkan. Mungkin berubah.",
+        "en": "Expected, based on media reports of this tour's first Asia shows (Kaohsiung, 19 to 22 November 2026), which kept the same fixed song order. The two surprise slots after Dynamite change every night and are left out. May change."
+      },
+      "sources": [
+        "https://www.philstar.com/headlines/2026/06/17/2535886/bts-adds-3rd-day-philippine-arirang-stop",
+        "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/988585/bts-in-manila-2027-venue-ticket-prices-for-arirang-concert-announced/story/",
+        "https://www.livenation.com/artist/K8vZ917KpXV/bts-events",
+        "https://sports.khan.co.kr/en/article/202611190721007",
+        "https://www.onbackstage.com/music/bts-arirang-world-tour-the-ultimate-setlist-that-could-define-their-historic-comeback",
+        "https://global.topstarnews.net/en/articleView.html?idxno=16282806"
+      ]
+    }
+  ]
+}
